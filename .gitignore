@@ -1,0 +1,30 @@
+# Local source archives and preserved repository metadata
+/.legacy-git/
+/Sayhi mohamed aziz/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+
+# Dependencies and build output
+**/node_modules/
+**/.next/
+**/out/
+**/build/
+**/target/
+*.tsbuildinfo
+
+# Runtime uploads and logs
+**/uploads/
+*.log
+
+# Editors and operating systems
+**/.idea/
+**/.vscode/
+.DS_Store
+Thumbs.db
